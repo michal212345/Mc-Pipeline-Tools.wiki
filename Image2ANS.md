@@ -1,4 +1,3 @@
-# Image2ANS
 ## How to install
 ### Basic method
 * Download, drag and drop the install script, and wait a moment for Autodesk Maya to install the required scripts.
